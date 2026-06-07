@@ -1,0 +1,17 @@
+{
+  "internship_period": "2026-01-15 to 2026-02-14",
+  "workflow": "Local LightRAG WebUI/API verification",
+  "documents_processed": 3,
+  "chunks_created": 15,
+  "graph_nodes": 133,
+  "graph_edges": 99,
+  "llm_response_cache_records": 33,
+  "query_modes_tested": [
+    "naive",
+    "local",
+    "global",
+    "hybrid/mix",
+    "streaming"
+  ],
+  "publication_boundary": "Sanitized portfolio metrics only; no proprietary company files, private documents, or copied third-party source code are included."
+}
